@@ -1,0 +1,16 @@
+warning: unused variable: `storage`
+   --> crates\radiant-core\src\worker.rs:102:28
+    |
+102 | ...a, storage) = {
+    |       ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_storage`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `radiant-core` (lib) generated 1 warning (run `cargo fix --lib -p radiant-core` to apply 1 suggestion)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.33s
+     Running `target\debug\radiant-core.exe`
+--- Radiant BitTorrent Client ---
+[2m2026-01-31T11:54:31.708777Z[0m [32m INFO[0m [2mradiant_core::engine[0m[2m:[0m Radiant Engine starting...
+Radiant Engine is running with Upload enabled (Port 6881).
+Engine is running. (Press Ctrl+C to exit)
+error: process didn't exit successfully: `target\debug\radiant-core.exe` (exit code: 1)
